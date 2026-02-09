@@ -1,70 +1,119 @@
-# Getting Started with Create React App
+# 🤖 OpenAI Chatbot – React Frontend (Chatbot UI)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Title
+**Conversational AI Chatbot using React (Frontend) and Flask + OpenAI (Backend)**
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Project Overview
+This project is the **React-based frontend UI** for a Conversational AI Chatbot system.  
+It allows users to interact with an AI chatbot through a modern web interface built using **React**.
 
-### `npm start`
+The chatbot logic itself **does NOT live in React**.  
+React acts as a **client** that communicates with a **Flask backend API**, which then connects to the **OpenAI API**.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project is part of the course **Designing Conversational AI**.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧠 System Architecture
+Browser → React UI → Flask API → OpenAI API → Flask → React UI
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🎯 Learning Objectives
+- Understand React component structure
+- Learn state management using useState
+- Communicate with backend APIs using fetch
+- Build real-world AI-powered web interfaces
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Technologies Used
+Frontend:
+- React (Create React App)
+- JavaScript (ES6)
+- HTML5
+- CSS3
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Backend (separate project):
+- Python
+- Flask
+- OpenAI API
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📂 Project Directory Structure
+```
+chatbot-ui/
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── App.js
+│   ├── ChatApp.jsx
+│   ├── ChatApp.css
+│   ├── index.js
+│   ├── index.css
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## ⚙️ Installation & Setup
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Step 1: Navigate to project
+```
+cd chatbot-ui
+```
 
-## Learn More
+### Step 2: Install dependencies
+```
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Step 3: Start React app
+```
+npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Open http://localhost:3000
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🔌 Backend Requirement
+Flask backend must be running on:
+http://localhost:5000/chat
 
-### Analyzing the Bundle Size
+Run backend using:
+```
+python Flask_API_For_React.py
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## ▶️ Available Scripts
+- npm start – Run development server
+- npm run build – Production build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🚀 Future Enhancements
+- Chat history UI
+- Authentication
+- Deployment (Netlify / Vercel)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 👨‍💻 Author
+**Nischal Aremanda**  
+GitHub: https://github.com/nischalare  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📄 License
+Educational use under **Sparktales Learning Solutions Pvt Ltd**
