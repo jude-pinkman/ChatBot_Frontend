@@ -108,12 +108,3 @@ python Flask_API_For_React.py
 - Deployment (Netlify / Vercel)
 
 ---
-
-## 👨‍💻 Author
-**Nischal Aremanda**  
-GitHub: https://github.com/nischalare  
-
----
-
-## 📄 License
-Educational use under **Sparktales Learning Solutions Pvt Ltd**
